@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  /* --color-*: initial; 
+  --color-background-100: rgba(23, 44, 55, 1);
+  --color-background-200: rgba(23, 44, 55, 1);
+  --color-text-100: rgba(23, 44, 55, 1);
+  --color-text-200: rgba(23, 44, 55, 1);
+  --color-border-100: rgba(23, 44, 55, 1);
+  --color-border-200: rgba(23, 44, 55, 1); */
+}
+#h1-header {
+  background: linear-gradient(to right, #a78bfa, #c4b5fd);
+  background-clip: text;
+}
+#h1-header::after {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 4px;
+  background: #a78bfa;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 2px;
+}
+.div-main:hover {
+  transform: translateY(-8px);
+}
+.div-top {
+  background: linear-gradient(135deg, #a78bfa, #8b5cf6);
+}
+.div-main:hover .div-top {
+  transform: scale(1.1);
+}
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: linear-gradient(135deg, #a78bfa, #8b5cf6);
+  width: 100%;
+  height: 5px;
+}
+footer button {
+  background: linear-gradient(135deg, #a78bfa, #8b5cf6);
+  box-shadow: 0 5px 15px rgba(139, 92, 246, 0.3);
+}
